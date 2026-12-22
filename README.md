@@ -21,7 +21,7 @@ Forager App is a small web app that you run on your own computer. It reads the C
 ## Tech stack
 
 - TypeScript throughout
-- React + Vite, shadcn/ui, Tailwind CSS
+- React + Vite, [Mantine](https://mantine.dev/) components
 - Node + [Hono](https://hono.dev/) server
 - Vega-Lite charts
 - A remote AI provider API (paid access recommended; free tiers may train on your data)

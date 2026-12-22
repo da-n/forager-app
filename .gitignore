@@ -13,37 +13,23 @@ local-data/
 .env
 .env.*
 !.env.example
+*.local
 
-# --- Logs ---
-logs
-*.log
-
-
-# --- Node ---
+# --- Node / build ---
 node_modules/
 dist/
+dist-ssr/
 coverage/
 *.tsbuildinfo
 .vite/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-node_modules
-dist
-dist-ssr
-*.local
+
+# --- Logs ---
+logs/
+*.log
 
 # --- OS / editor ---
 .DS_Store
 .idea/
-.vscode/
-*.swp
 .vscode/*
 !.vscode/extensions.json
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
 *.sw?

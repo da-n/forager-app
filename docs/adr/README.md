@@ -11,5 +11,6 @@
 | [0007](0007-licence-mit.md) | Licence: MIT |
 | [0008](0008-repository-layout-and-data-hygiene.md) | Repository layout and data hygiene |
 | [0009](0009-dependency-sourcing.md) | Dependency sourcing |
+| [0010](0010-ui-components-mantine.md) | UI components: Mantine |
 
 New ADRs use [0000-template.md](0000-template.md).
