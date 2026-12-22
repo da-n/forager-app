@@ -1,0 +1,29 @@
+# --- Real user data: never commit ---
+# Real Huckleberry exports and anything derived from them live here only.
+local-data/
+# Safety net: ignore CSVs everywhere except synthetic fixtures under testdata/.
+*.csv
+!**/testdata/**/*.csv
+# Databases may contain real data.
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Node ---
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.vite/
+npm-debug.log*
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
