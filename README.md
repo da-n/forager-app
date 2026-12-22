@@ -1,6 +1,6 @@
 # Forager App
 
-*Forage through your baby's data. An unofficial explorer for Huckleberry app exports.*
+_Forage through your baby's data. An unofficial explorer for Huckleberry app exports._
 
 > **Status: pre-MVP.** The project is in planning and groundwork. There is nothing to run yet.
 
@@ -30,12 +30,15 @@ Decisions and their reasons are recorded in [docs/adr](docs/adr).
 
 ## Getting started
 
-Not ready yet. The planned setup:
+Not ready for use yet. To run the development build:
 
-1. Install the current Node LTS.
+1. Install Node 22.18 or later. The server runs TypeScript directly using Node's built-in type stripping.
 2. `npm install`
-3. Copy `.env.example` to `.env` and add your AI API key.
-4. `npm run dev`, then open the local URL it prints.
+3. `npm run dev`, then open the local URL Vite prints. This starts the Vite client and the Hono server (on `127.0.0.1:8787`) together.
+
+To run the production build: `npm run build`, then `npm start`, then open http://127.0.0.1:8787.
+
+Later, you'll also copy `.env.example` to `.env` and add your AI API key.
 
 If you use a private npm registry or mirror, configure it in your user-level `~/.npmrc`, not in the project.
 

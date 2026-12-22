@@ -16,7 +16,18 @@ The project is pre-MVP, so its structure will change. Please open an issue to di
 
 ## Development setup
 
-Not ready yet; see the README.
+See [Getting started](README.md#getting-started) in the README. Useful scripts:
+
+| Script                                    | What it does                                      |
+| ----------------------------------------- | ------------------------------------------------- |
+| `npm run dev`                             | Vite client and Hono server together, with reload |
+| `npm test` / `npm run test:watch`         | Vitest, once or in watch mode                     |
+| `npm run typecheck`                       | TypeScript across client, server and config       |
+| `npm run lint`                            | oxlint                                            |
+| `npm run format` / `npm run format:check` | Prettier, write or check                          |
+| `npm run build` then `npm start`          | Production build, served by the Hono server       |
+
+Tests live next to the code they test, as `*.test.ts` or `*.test.tsx`.
 
 ## Definition of done
 

@@ -13,6 +13,7 @@ labels: bug
 **Steps to reproduce**
 
 **Environment**
+
 - Forager App version:
 - OS and version:
 - AI provider and model (if relevant):
